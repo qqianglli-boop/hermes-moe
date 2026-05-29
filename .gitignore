@@ -1,8 +1,9 @@
 # Generated expert personas (sample)
 # Full library: 38 experts across macro, commodities, quant, fixed income, geopolitics, equity strategy
 
-# Viewpoint databases (core data — excluded)
-*.json
+# Viewpoint databases and generation records (core data — excluded)
+*专家现实观点.json
+*生成记录.json
 
 # Raw source materials (copyrighted)
 *.md.raw
