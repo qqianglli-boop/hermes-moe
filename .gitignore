@@ -1,0 +1,22 @@
+# Generated expert personas (sample)
+# Full library: 38 experts across macro, commodities, quant, fixed income, geopolitics, equity strategy
+
+# Viewpoint databases (core data — excluded)
+*.json
+
+# Raw source materials (copyrighted)
+*.md.raw
+
+# Evolution feedback (internal process)
+.evolution_feedback/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sync conflicts
+*.sync-conflict-*
