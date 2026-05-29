@@ -1,7 +1,7 @@
 # Multi-Expert Joint Analysis — March 2026 Macro Data (Sample, Redacted)
 
 > **Analysis Date**: 2026-04-23
-> **Participating Experts**: 沧海一土狗 (Macro), 凭栏欲言 (Macro-Critical), 太平洋策略随笔 (Strategy)
+> **Participating Experts**: EXP-宏观固收-A (Macro), EXP-宏观周期-B (Macro-Critical), EXP-策略研究-A (Strategy)
 > **Status**: ✅ Completed
 >
 > ⚠️ **Note**: This is a redacted sample demonstrating the multi-expert analysis workflow. Specific investment recommendations and ticker symbols have been removed. The methodology and analytical frameworks are preserved in full.
@@ -21,7 +21,7 @@
 
 ---
 
-## Expert 1: 沧海一土狗 — Supply-Demand + Expectation-Reality Separation
+## Expert 1: EXP-宏观固收-A — Supply-Demand + Expectation-Reality Separation
 
 ### Framework Application
 
@@ -43,7 +43,7 @@
 
 ---
 
-## Expert 2: 凭栏欲言 — Critical Depth + Supply-Demand Structure + Counterparty Framework
+## Expert 2: EXP-宏观周期-B — Critical Depth + Supply-Demand Structure + Counterparty Framework
 
 ### Framework Application
 
@@ -71,7 +71,7 @@
 
 ---
 
-## Expert 3: 太平洋策略随笔 — 2D Sentiment Framework + Diffusion/Divergence
+## Expert 3: EXP-策略研究-A — 2D Sentiment Framework + Diffusion/Divergence
 
 ### Framework Application
 
@@ -97,7 +97,7 @@
 
 ### Consensus & Divergence
 
-| Dimension | 沧海一土狗 | 凭栏欲言 | 太平洋策略随笔 | Consensus |
+| Dimension | EXP-宏观固收-A | EXP-宏观周期-B | EXP-策略研究-A | Consensus |
 |-----------|-----------|---------|--------------|-----------|
 | Economic Cycle | Recovery confirmed (real improvement) | Hole-filling (not genuine recovery) | Early structural bull | ⚠️ Divergent |
 | Liquidity | Accommodative maintained | Constrained (FX) | Moderately loose | Neutral |

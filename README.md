@@ -8,6 +8,12 @@
 
 **核心理念**：不是让一个 LLM 回答所有问题，而是构建一个"虚拟投研团队"，每位专家拥有独立的人格、能力地图和观点数据库，通过多专家联合分析产出超越单体的洞见。
 
+**本项目最大价值在于："让你能够拥有他人的视角分析问题"。**
+
+> ⚠️ **免责声明**：本项目中的专家材料仅为系统测试与功能演示使用，模拟分析结果并非相关专家本人意见，请认真鉴别。如涉及侵权，请联系删除。
+>
+> 📖 **理论来源**：本系统的 α/Ω 递归自优化架构受 [A Formalization of Recursive Self-Optimizing Generative Systems](https://github.com/2025Emma/vibe-coding-cn/blob/main/i18n/zh/documents/Methodology%20and%20Principles/A%20Formalization%20of%20Recursive%20Self-Optimizing%20Generative%20Systems.md) 理论启发，该论文形式化了"生成器→优化器→元生成器"的递归不动点语义。
+
 ---
 
 ## English
@@ -15,6 +21,12 @@
 ### What is Hermes MoE?
 
 Hermes MoE (Mixture of Experts) is a framework for creating, managing, and orchestrating LLM-powered expert personas. It was built to solve a specific problem: **a single LLM, no matter how capable, cannot match the depth and diversity of a team of specialized analysts.**
+
+**The core value of this project: "enabling you to analyze problems through the lens of others."**
+
+> ⚠️ **Disclaimer**: The expert materials in this project are used solely for system testing and functional demonstration. Simulated analysis results do NOT represent the opinions of the referenced experts — please evaluate critically. If any content infringes on rights, contact for removal.
+>
+> 📖 **Theoretical Foundation**: The α/Ω recursive self-optimization architecture is inspired by [A Formalization of Recursive Self-Optimizing Generative Systems](https://github.com/2025Emma/vibe-coding-cn/blob/main/i18n/zh/documents/Methodology%20and%20Principles/A%20Formalization%20of%20Recursive%20Self-Optimizing%20Generative%20Systems.md), which formalizes the "generator → optimizer → meta-generator" recursive fixed-point semantics.
 
 The system has three core innovations:
 
@@ -60,8 +72,9 @@ The system has three core innovations:
         ┌──────────────────────┴──────────────────────┐
         │               38 Expert Personas              │
         │  ┌─────────┐ ┌─────────┐     ┌─────────┐    │
-        │  │ 沧海一土狗 │ │ 培风客  │ ... │ 花小姐   │    │
-        │  │ (Macro)  │ │ (Geo)   │     │ (Quant)  │    │
+        │  ┌──────────┐ ┌──────────┐     ┌──────────┐    │
+        │  │ 宏观固收-A │ │ 地缘商品-A│ ... │ 量化投资-B│    │
+        │  │ (Macro)  │ │ (Geo)    │     │ (Quant)  │    │
         │  └─────────┘ └─────────┘     └─────────┘    │
         └──────────────────────┬──────────────────────┘
                                │
@@ -105,7 +118,7 @@ hermes-moe/
 │   └── omega_optimizer_v1.0.md  # Quality optimization meta-prompt
 ├── experts/
 │   └── samples/
-│       └── 花小姐的春天/          # Sample expert: Python quant strategy researcher
+│       └── EXP-量化投资-B/            # Sample expert: Python quant strategy researcher (anonymized)
 │           ├── 专家人格提示词.md
 │           └── 专家能力地图.json
 ├── analysis-samples/
